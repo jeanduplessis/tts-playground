@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "speak"
+version = "0.1.0"
+description = "Stream text-to-speech from the terminal using Kokoro via MLX-Audio"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "mlx-audio>=0.4",
+    "sounddevice>=0.5",
+    "soundfile>=0.13",
+    "numpy",
+    "misaki",
+    "phonemizer-fork",
+]
+
+[project.scripts]
+tts = "speak.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

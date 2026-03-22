@@ -1,0 +1,9 @@
+output/
+voices/*/reference.wav
+__pycache__/
+*.pyc
+.venv/
+models/
+*.egg-info/
+dist/
+build/
